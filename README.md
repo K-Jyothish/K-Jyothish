@@ -1,4 +1,4 @@
-# Hi Flocks 👋
+# Hi 👋🏻
 
 I'm **Jyothish K.**
 
