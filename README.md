@@ -1,12 +1,12 @@
-# Hello 👋
+# Hi Flocks 👋
 
 I'm **Jyothish K.**
 
-I’m a **Computer Science & Engineering researcher and developer** interested in R&D across **Machine Learning, Deep Learning, Artificial Intelligence, and Computer Vision**.
+I'm interested in **R&D in Computer Science**, particularly in **Machine Learning, Deep Learning, and Computer Vision**. I enjoy taking an idea, turning it into an experiment, and then spending an unreasonable amount of time figuring out why the experiment worked—or why it suddenly stopped working. 🤖
 
-Currently, I’m pursuing my **M.Tech in Computer Science & Engineering at TKM College of Engineering** and working as a **Research Intern at the Advanced Geometric Computing Lab (AGCL), IIT Madras**.
+Currently, I'm pursuing my **M.Tech in Computer Science & Engineering at TKM College of Engineering** and working as a **Research Intern at the Advanced Geometric Computing Lab (AGCL), IIT Madras**.
 
-I enjoy taking research ideas from **“what if?” → experiments → prototypes → working systems** — with the occasional detour through `why_does_this_work.py` 🤖
+My work sits somewhere between **research and development**—exploring ideas, building prototypes, experimenting with models, and trying to turn research problems into things that actually run.
 
 ## `$ whoami`
 
@@ -14,28 +14,14 @@ I enjoy taking research ideas from **“what if?” → experiments → prototyp
 - 🔬 **Research Intern** — Advanced Geometric Computing Lab (AGCL), IIT Madras
 - 🏆 **IITM Pravartak Fellow**
 - 📄 **IEEE Xplore Published Researcher**
-- 🧠 **Research Interests:** Machine Learning, Deep Learning, AI & Computer Vision
-- 💻 **Languages:** Python, C, Java
-- 🛠️ **Technologies:** ML, Deep Learning, OpenCV, Web Technologies & AWS
-- 🧪 **R&D:** Research • Experimentation • Prototyping • Development
-
-## `$ currently`
-
-🔬 Exploring research problems in **AI and Computer Science**  
-🧠 Learning, experimenting, and building with **ML & Deep Learning**  
-💻 Turning ideas and experiments into working code  
-📚 Reading papers and occasionally questioning my life choices after seeing the loss curve
-
-## `$ philosophy`
-
-> **R&D | Where "what if?" becomes "let's build it."**
+- 🧠 **Interests:** Machine Learning, Deep Learning, Artificial Intelligence & Computer Vision
+- 🛠️ **Tools & Technologies:** Python, C, Java, Machine Learning, Deep Learning, OpenCV, Web Technologies & AWS
+- 🧪 **R&D:** Research, experimentation, prototyping, and building things to see if they work
+- 👨‍🏫 I enjoy teaching, exploring new ideas, and occasionally debugging problems that weren't supposed to exist.
 
 ## `$ ping`
 
 - 💼 **LinkedIn:** [linkedin.com/in/jyothish-k-3bb287241](https://www.linkedin.com/in/jyothish-k-3bb287241)
 - 💻 **GitHub:** [github.com/K-Jyothish](https://github.com/K-Jyothish)
 - 📧 **Email:** [k.jyothish.2k01@gmail.com](mailto:k.jyothish.2k01@gmail.com)
-
----
-
-*Building, experimenting, debugging — and occasionally wondering why it worked yesterday.* ☕
+- 🌍 **Based in India** — somewhere between research papers, experiments, and "let me just try one more thing." ☕
