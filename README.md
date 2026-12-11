@@ -14,7 +14,7 @@ I turn research ideas into working systems: prototype, measure honestly, and ite
 - 🎓 **M.Tech, Computer Science & Engineering**, TKM College of Engineering
 - 🏆 **IITM Pravartak Fellow**
 - 📄 **3 IEEE conference papers** (IEEE IC3SIS 2026, IEEE ICTEST 2025), listed below
-- 👨‍🏫 I enjoy teaching and explaining why a model works, or why it stopped working
+- 👨‍🏫 I enjoy explaining why a model works, or why it stopped working
 
 ---
 
