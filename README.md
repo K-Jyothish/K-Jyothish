@@ -35,6 +35,7 @@ I turn research ideas into working systems: prototype, measure honestly, and ite
 | [**braille-ocr**](https://github.com/K-Jyothish/braille-ocr) | Reads photos of Braille pages and converts them to text. Uses confidence-guided LLM correction that guards against hallucinated fixes, plus photorealistic synthetic data and leak-free evaluation | PyTorch · OpenCV · Liblouis · LLMs |
 | [**Waste-Classifier**](https://github.com/K-Jyothish/Waste-Classifier) | Sorts waste images with CLIP: zero-shot vs few-shot vs unsupervised, with occlusion explainability. *Code for the IEEE IC3SIS 2026 paper* | CLIP · scikit-learn · Gradio |
 | [**Braille_Translation_Unet_LLM**](https://github.com/K-Jyothish/Braille_Translation_Unet_LLM) | First Braille-to-text prototype: U-Net dot segmentation, CNN cell classifier, Liblouis and LLM correction | PyTorch · OpenCV · Flask |
+| [**cad-part-segmentation**](https://github.com/K-Jyothish/cad-part-segmentation) | Tests whether general 3D part segmenters (SAMPart3D, P3-SAM) can split CAD models into meaningful parts, scored against B-rep ground truth on MMCAD. Includes an offline 3D viewer for side-by-side comparison | PyTorch · three.js · FreeCAD · Blender |
 
 **🛡️ Research: cyber-physical security for water networks**
 
