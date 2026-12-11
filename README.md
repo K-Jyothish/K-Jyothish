@@ -26,15 +26,33 @@ I turn research ideas into working systems: prototype, measure honestly, and ite
 
 ---
 
-### 🚀 Featured projects
+### 🚀 Projects at a glance
+
+**🔬 Research: computer vision and AI**
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**braille-ocr**](https://github.com/K-Jyothish/braille-ocr) | Optical Braille recognition from photos with confidence-guided, hallucination-guarded LLM correction. Photorealistic synthetic data, leak-free evaluation | PyTorch · OpenCV · Liblouis · LLMs |
-| [**LightEdge-IDS**](https://github.com/K-Jyothish/LightEdge-IDS) | Real-time intrusion detection for water distribution networks using zone-wise GRU adapters + GCN, deployed on Raspberry Pi. **F1 0.94, AUC 0.98** on BATADAL | PyTorch · NetworkX · Streamlit · RPi |
-| [**Waste-Classifier**](https://github.com/K-Jyothish/Waste-Classifier) | Zero-shot vs few-shot vs unsupervised waste sorting with CLIP, with occlusion explainability. Code for the IEEE IC3SIS 2026 paper | CLIP · scikit-learn · Gradio |
+| [**braille-ocr**](https://github.com/K-Jyothish/braille-ocr) | Reads photos of Braille pages and converts them to text. Uses confidence-guided LLM correction that guards against hallucinated fixes, plus photorealistic synthetic data and leak-free evaluation | PyTorch · OpenCV · Liblouis · LLMs |
+| [**Waste-Classifier**](https://github.com/K-Jyothish/Waste-Classifier) | Sorts waste images with CLIP: zero-shot vs few-shot vs unsupervised, with occlusion explainability. *Code for the IEEE IC3SIS 2026 paper* | CLIP · scikit-learn · Gradio |
+| [**Braille_Translation_Unet_LLM**](https://github.com/K-Jyothish/Braille_Translation_Unet_LLM) | First Braille-to-text prototype: U-Net dot segmentation, CNN cell classifier, Liblouis and LLM correction | PyTorch · OpenCV · Flask |
+
+**🛡️ Research: cyber-physical security for water networks**
+
+| Project | What it does | Stack |
+|---|---|---|
+| [**LightEdge-IDS**](https://github.com/K-Jyothish/LightEdge-IDS) | Real-time intrusion detection with zone-wise GRU adapters + GCN, deployed on a Raspberry Pi. **F1 0.94, AUC 0.98** on BATADAL | PyTorch · NetworkX · Streamlit · RPi |
+| [**WDS-Cyber-Defense-System**](https://github.com/K-Jyothish/WDS-Cyber-Defense-System) | Benchmarks RF, XGBoost, LSTM and GAT-GRU for cyberattack detection on BATADAL, with a FastAPI inference service. *Related to the IEEE IC3SIS 2026 paper* | scikit-learn · TensorFlow · PyTorch · FastAPI |
+
+**🌐 Apps and tools**
+
+| Project | What it does | Stack |
+|---|---|---|
+| [**week2score**](https://github.com/K-Jyothish/week2score) · [live](https://week2score.onrender.com/) | Turns assignment-solution PDFs into practice sessions and timed exams, with layout-aware parsing and a review step | Flask · Docker · CI |
 | [**VeenaApp**](https://github.com/K-Jyothish/VeenaApp) · [live](https://k-jyothish.github.io/VeenaApp/) | Playable Saraswati Veena in the browser: physical-model synthesis, ragas, tala and a song tutor | JavaScript · Web Audio · Vite |
-| [**Secret-Santa**](https://github.com/K-Jyothish/Secret-Santa) | Full-stack gift-exchange organiser with constraint-aware pairing and email delivery tracking | Flask · SQLAlchemy |
+| [**portfolio**](https://github.com/K-Jyothish/portfolio) · [live](https://www.jyothishk.online/) | Source of my research website | Next.js · TypeScript · Tailwind |
+| [**Secret-Santa**](https://github.com/K-Jyothish/Secret-Santa) | Gift-exchange organiser that respects pairing restrictions and tracks email delivery | Flask · SQLAlchemy |
+| [**Expense-Tracker**](https://github.com/K-Jyothish/Expense-Tracker) | Expense tracking with budgets, spending forecasts and email alerts | Flask · SQLite · NumPy |
+| [**Chicken-Catcher**](https://github.com/K-Jyothish/Chicken-Catcher) | Reflex arcade game | Python · Pygame |
 
 ---
 
@@ -67,10 +85,3 @@ Computer vision · Deep learning · Graph neural networks · Anomaly and intrusi
 
 Open to research collaborations, internships and R&D roles. The fastest way to reach me is [LinkedIn](https://www.linkedin.com/in/jyothish-k-3bb287241) or [email](mailto:k.jyothish.2k01@gmail.com).
 
-<!--
-Optional: GitHub stats cards from a third-party service. Uncomment if you like them.
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=K-Jyothish&show_icons=true&hide_border=true&theme=transparent" alt="GitHub stats">
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=K-Jyothish&layout=compact&hide_border=true&theme=transparent" alt="Top languages">
-</p>
--->
